@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+        header {
+            background: #333;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav {
+            background: #555;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            padding: 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .project {
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #333;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>홍길동 포트폴리오</h1>
+    <p>웹 개발자 | 프론트엔드 | 백엔드</p>
+</header>
+
+<nav>
+    <a href="#about">소개</a>
+    <a href="#projects">프로젝트</a>
+    <a href="#contact">연락처</a>
+</nav>
+
+<section id="about">
+    <h2>소개</h2>
+    <p>
+        안녕하세요! 저는 웹 개발자 홍길동입니다.
+        사용자 경험을 중요하게 생각하며 다양한 웹 서비스를 개발하고 있습니다.
+    </p>
+</section>
+
+<section id="projects">
+    <h2>프로젝트</h2>
+    <div class="projects">
+        <div class="project">
+            <h3>프로젝트 1</h3>
+            <p>간단한 설명을 적어주세요.</p>
+        </div>
+        <div class="project">
+            <h3>프로젝트 2</h3>
+            <p>간단한 설명을 적어주세요.</p>
+        </div>
+        <div class="project">
+            <h3>프로젝트 3</h3>
+            <p>간단한 설명을 적어주세요.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>연락처</h2>
+    <p>Email: your@email.com</p>
+    <p>GitHub: github.com/yourname</p>
+</section>
+
+<footer>
+    <p>© 2026 홍길동. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
